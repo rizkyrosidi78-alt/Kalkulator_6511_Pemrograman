@@ -1,0 +1,8 @@
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.exe.config
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.exe
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.pdb
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.csproj.AssemblyReference.cache
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.csproj.CoreCompileInputs.cache
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.exe
+D:\25.11.6511 Rosid\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.pdb
