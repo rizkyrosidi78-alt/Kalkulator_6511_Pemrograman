@@ -1,0 +1,7 @@
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.exe.config
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.exe
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\bin\Debug\ClassdanObject_6511_Pemrograman.pdb
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.csproj.AssemblyReference.cache
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.csproj.CoreCompileInputs.cache
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.exe
+D:\Visual Studio 2026\ClassdanObject_6511_Pemrograman\ClassdanObject_6511_Pemrograman\obj\Debug\ClassdanObject_6511_Pemrograman.pdb
